@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Fino Grão - Cafés Especiais | Itabuna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#17110d;--grao:#4a2b1b;--giz:#efe6d4;--cara:#d79a45;--amora:#a8233f;--cr:#fbf6ea}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Work Sans',sans-serif;background:var(--cr);color:var(--ink);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:800;line-height:1.02;letter-spacing:-.01em}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.dk{background:var(--ink);color:var(--giz)}
+.gr{background:var(--grao);color:var(--giz)}
+.tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--amora);margin-bottom:14px}
+.dk .tag,.gr .tag{color:var(--cara)}
+h2{font-size:clamp(34px,8vw,60px);margin-bottom:18px}
+.btn{display:inline-block;background:var(--cara);color:var(--ink);font-weight:600;padding:15px 24px;text-decoration:none;border-radius:4px;border:2px solid var(--cara)}
+.btn.o{background:none;color:var(--giz);border-color:var(--giz)}
+nav{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--giz)}
+nav .w{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:16px}
+nav b{font-family:Fraunces,serif;font-size:19px}
+nav .btn{padding:9px 16px;font-size:14px}
+.hero{padding:0;background:var(--ink);color:var(--giz)}
+.hero .ph{aspect-ratio:4/3;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:40px 20px 56px}
+.hero h1{font-size:clamp(46px,13vw,104px);margin-bottom:18px}
+.hero h1 em{color:var(--cara);font-weight:500}
+.hero p{max-width:520px;margin-bottom:26px;opacity:.9}
+.bt{display:flex;gap:14px;flex-wrap:wrap}
+.faixa{background:var(--cara);padding:22px 0;font-family:Fraunces,serif;font-size:clamp(20px,5vw,30px);font-weight:800}
+.faixa .w{display:flex;gap:10px 30px;flex-wrap:wrap;justify-content:space-between}
+.vit{display:grid;gap:28px}
+.it{background:#fff;border:2px solid var(--ink);display:flex;flex-direction:column}
+.it .pic{aspect-ratio:4/5;overflow:hidden}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it div.t{padding:20px 20px 24px}
+.it h3{font-size:30px;margin-bottom:8px}.it p{margin-bottom:16px}
+.it .btn{background:var(--ink);color:var(--giz);border-color:var(--ink)}
+.frase{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:clamp(28px,7vw,54px);line-height:1.15}
+.casa{display:grid;gap:30px}
+.casa img{width:100%}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal .pic{aspect-ratio:1;overflow:hidden}.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:span 2;aspect-ratio:16/10}
+.dep{display:grid;gap:20px}
+.dep blockquote{border-left:4px solid var(--cara);padding:6px 0 6px 20px;font-family:Fraunces,serif;font-size:22px;line-height:1.3}
+.dep cite{display:block;font:500 14px 'Work Sans';margin-top:10px;font-style:normal;color:var(--cara)}
+.pas{display:grid;gap:18px;counter-reset:p}
+.pas div{border-top:2px solid var(--giz);padding-top:14px}
+.pas b{font-family:Fraunces,serif;font-size:26px;display:block}
+form{background:var(--giz);color:var(--ink);padding:26px;border-radius:6px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:16px}
+legend{font-family:Fraunces,serif;font-size:26px;font-weight:800;margin-bottom:10px}
+fieldset label{display:block;padding:12px 14px;border:2px solid var(--ink);cursor:pointer}
+label:has(input[type=checkbox]:checked){background:var(--ink);color:var(--giz)}
+label:has(:focus-visible){outline:3px solid var(--amora);outline-offset:2px}
+input[type=text]{width:100%;padding:12px;font:inherit;border:2px solid var(--ink);margin:6px 0 14px;background:#fff}
+[data-msg]{background:#fff;padding:12px;margin-bottom:16px;font-size:15px;border-left:4px solid var(--cara)}
+form .btn{background:var(--ink);color:var(--giz);border-color:var(--ink)}
+details{border-top:1px solid rgba(239,230,212,.3);padding:18px 0}
+summary{cursor:pointer;font-family:Fraunces,serif;font-size:22px;font-weight:800}
+details p{margin-top:10px;opacity:.9}
+.hor{display:grid;gap:8px;max-width:420px;margin:18px 0}
+.hor div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(239,230,212,.3);padding:8px 0}
+footer{background:var(--ink);color:var(--giz);padding:40px 0 120px;font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px #0006}
+.fix.on{transform:none}
+@media(min-width:760px){
+ .hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:640px}.hero .ph{aspect-ratio:auto;order:2}
+ .hero .tx{display:flex;flex-direction:column;justify-content:center;padding:60px max(20px,5vw)}
+ .vit{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa{grid-template-columns:1fr 1fr;align-items:center}
+ .dep{grid-template-columns:1fr 1fr}.pas{grid-template-columns:repeat(3,1fr)}
+ .gal{grid-template-columns:repeat(3,1fr)}.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:span 2;aspect-ratio:auto}
+ .fix{display:none}
+}
+</style></head><body>
+<nav><div class="w"><b>Fino Grão</b><a class="btn" data-btn data-botao-topo href="#pedido">Fazer pedido</a></div></nav>
+<header class="hero">
+ <div class="ph"><img src="img/topo.jpg" alt="Cappuccino com chantilly de chocolate na xícara Fino Grão" width="1400" height="750"></div>
+ <div class="tx"><p class="tag" data-abre="0" style="color:var(--cara)">Cafés especiais · Itabuna</p>
+ <h1 data-abre="1">Fino <em>Grão</em></h1>
+ <p data-abre="2">Café coado na hora, torta fatiada e café da manhã de balcão cheio. Passa aqui, ou monte o pedido e chama no WhatsApp.</p>
+ <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn o" data-btn href="#cardapio">Ver o que tem</a></div></div>
+</header>
+<div class="faixa"><div class="w"><span>Nota 4,6 no Google</span><span>165 avaliações</span><span>Seg a sáb</span></div></div>
+
+<section id="cardapio"><div class="w"><p class="tag">A vitrine</p><h2>O que sai da cozinha e da máquina</h2>
+<div class="vit">
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/capuccino.jpg" alt="Cappuccino com chantilly de chocolate" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Cappuccino com chantilly</h3><p>Para a tarde de conversa que não tem hora para acabar.</p><a class="btn" data-btn href="#pedido">Quero esse</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/cafe-manha.jpg" alt="Café da manhã com ovos e café" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Café da manhã</h3><p>Prato quente e um café preto ao lado, antes de o dia começar de verdade.</p><a class="btn" data-btn href="#pedido">Quero esse</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/garrafa.jpg" alt="Café passado na garrafa" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Café passado na garrafa</h3><p>Para dividir à mesa com quem está do outro lado.</p><a class="btn" data-btn href="#pedido">Quero esse</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta de frutas vermelhas" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Torta de frutas vermelhas</h3><p>A fatia para fechar o café com doce.</p><a class="btn" data-btn href="#pedido">Quero essa</a></div></article>
+</div></div></section>
+
+<section class="dk"><div class="w"><p class="tag">O jeito da casa</p><p class="frase" data-palavras>Café bom pede tempo, mesa e alguém que explique qual grão combina com a sua cafeteira.</p></div></section>
+
+<section class="gr"><div class="w casa"><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão e mesas da cafeteria" loading="lazy" width="980" height="900"></div></div>
+<div><p class="tag">A casa</p><h2>Balcão, mesas de madeira e parede de cafés</h2><p>Na Travessa Adolfo Leite, no Centro de Itabuna, você escolhe do balcão e senta para tomar com calma. Tem também grão e pó de café para levar.</p></div></div></section>
+
+<section><div class="w"><p class="tag">Na mesa</p><h2>Mais de perto</h2>
+<div class="gal"><div class="pic"><img src="img/g1.jpg" alt="Chantilly de chocolate no cappuccino" loading="lazy" width="900" height="560"></div><div class="pic"><img src="img/g2.jpg" alt="Café preto na xícara" loading="lazy" width="900" height="900"></div><div class="pic"><img src="img/g3.jpg" alt="Xícaras Fino Grão" loading="lazy" width="900" height="900"></div><div class="pic"><img src="img/g4.jpg" alt="Fatia de torta" loading="lazy" width="900" height="900"></div><div class="pic"><img src="img/g5.jpg" alt="Prato do café da manhã" loading="lazy" width="900" height="900"></div><div class="pic"><img src="img/g6.jpg" alt="Garrafa de café" loading="lazy" width="900" height="560"></div></div></div></section>
+
+<section class="dk"><div class="w"><p class="tag">Quem já foi</p><h2>Quem deu 5 estrelas</h2>
+<div class="dep"><blockquote>Ambiente agradável, atendentes educados e prestativos, grande variedade de lanches salgados e doces; possui itens sem lactose e o café expresso é bom.<cite>Flávia L., no Google</cite></blockquote>
+<blockquote>Cafeteria maravilhosa, excelentes cafés e guloseimas Além de um ótimo grão ou pó de café para levar. O dono do local atende de forma fantástica e indica o melhor grão ou pó de acordo com a sua cafeteira. Parabéns!<cite>Marcus S., no Google</cite></blockquote></div></div></section>
+
+<section class="gr"><div class="w"><p class="tag">Como funciona</p><h2>Três passos</h2>
+<div class="pas"><div><b>1. Escolha</b>Marque o que você quer abaixo.</div><div><b>2. Envie</b>A mensagem já sai pronta no WhatsApp.</div><div><b>3. Combine</b>A casa responde com valores e como retirar.</div></div></div></section>
+
+<section id="pedido"><div class="w"><p class="tag">Pedido</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5573988756818" data-oi="Oi, Fino Grão! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="um cappuccino com chantilly" checked> Cappuccino com chantilly</label>
+<label><input type="checkbox" value="um café da manhã"> Café da manhã</label>
+<label><input type="checkbox" value="um café passado na garrafa"> Café passado na garrafa</label>
+<label><input type="checkbox" value="uma fatia de torta de frutas vermelhas"> Torta de frutas vermelhas</label>
+<label><input type="checkbox" value="grão ou pó de café para levar"> Grão ou pó para levar</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Fino Grão! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5573988756818" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section class="dk"><div class="w"><p class="tag">Dúvidas</p><h2>Antes de ir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens no formulário e envie pelo WhatsApp. A mensagem já vai escrita.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem café para levar?</summary><p>Sim, tem grão e pó de café para levar, segundo quem já foi.</p></details>
+<details><summary>Tem opção sem lactose?</summary><p>Uma cliente cita itens sem lactose. Pergunte no WhatsApp quais estão disponíveis hoje.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá. Tv. Adolfo Leite, Centro, Itabuna - BA.</p></details></div></section>
+
+<section class="gr"><div class="w"><p class="tag">Horário e endereço</p><h2>Venha tomar um café</h2>
+<div class="hor"><div><span>Segunda a sexta</span><span>08:30 – 18:30</span></div><div><span>Sábado</span><span>08:30 – 13:00</span></div><div><span>Domingo</span><span>Fechado</span></div></div>
+<p>Tv. Adolfo Leite, Centro, Itabuna - BA, 45600-160<br>WhatsApp (73) 98875-6818</p>
+<p style="margin-top:22px"><a class="btn" data-btn href="https://maps.google.com/?cid=1755782078806040751" target="_blank" rel="noopener">Ver no mapa</a></p></div></section>
+<footer><div class="w">Fino Grão - Cafés Especiais · Itabuna, BA</div></footer>
+<a class="btn fix" data-btn id="fix" href="#pedido">Fazer pedido</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
